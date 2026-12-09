@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" width="960" height="368" role="img" aria-label="Official Qwen4-35B-A3B-FP8 throughput scaling on Mixed and Math" style="background:#FFFFFF;font-family:-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif">
+<rect width="960" height="368" fill="#FFFFFF"/>
+<line x1="152.0" y1="20.0" x2="174.0" y2="20.0" stroke="#2B4ACB" stroke-width="2.80"/>
+<circle cx="163.0" cy="20.0" r="3.8" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.10"/>
+<text x="180.0" y="23.8" font-size="10.3" fill="#0F172A" font-weight="700" text-anchor="start">FlashSpec</text>
+<line x1="276.0" y1="20.0" x2="298.0" y2="20.0" stroke="#334155" stroke-width="1.70" stroke-dasharray="6,3,2,3"/>
+<rect x="283.8" y="16.8" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<text x="304.0" y="23.8" font-size="10.3" fill="#334155" font-weight="500" text-anchor="start">vLLM AR</text>
+<line x1="392.0" y1="20.0" x2="414.0" y2="20.0" stroke="#94A3B8" stroke-width="1.70" stroke-dasharray="5,3"/>
+<circle cx="403.0" cy="20.0" r="3.3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.50"/>
+<text x="420.0" y="23.8" font-size="10.3" fill="#334155" font-weight="500" text-anchor="start">vLLM DFlash2</text>
+<line x1="538.0" y1="20.0" x2="560.0" y2="20.0" stroke="#475569" stroke-width="1.70" stroke-dasharray="7,3"/>
+<polygon points="549.0,16.2 545.2,23.2 552.8,23.2" fill="#FFFFFF" stroke="#475569" stroke-width="1.50"/>
+<text x="566.0" y="23.8" font-size="10.3" fill="#334155" font-weight="500" text-anchor="start">SGLang DFlash2</text>
+<line x1="694.0" y1="20.0" x2="716.0" y2="20.0" stroke="#64748B" stroke-width="1.60" stroke-dasharray="2,3"/>
+<polygon points="705.0,16.4 708.6,20.0 705.0,23.6 701.4,20.0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.40"/>
+<text x="722.0" y="23.8" font-size="10.3" fill="#334155" font-weight="500" text-anchor="start">SGLang AR</text>
+<text x="64.0" y="60.0" font-size="13.5" fill="#0F172A" font-weight="700" text-anchor="start">Mixed (bench-v2 dev)</text>
+<line x1="64.0" y1="308.0" x2="456.0" y2="308.0" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="54.0" y="311.5" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">0</text>
+<line x1="64.0" y1="266.2" x2="456.0" y2="266.2" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="54.0" y="269.7" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">2k</text>
+<line x1="64.0" y1="224.4" x2="456.0" y2="224.4" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="54.0" y="227.9" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">4k</text>
+<line x1="64.0" y1="182.6" x2="456.0" y2="182.6" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="54.0" y="186.1" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">6k</text>
+<line x1="64.0" y1="140.9" x2="456.0" y2="140.9" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="54.0" y="144.4" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">8k</text>
+<line x1="64.0" y1="99.1" x2="456.0" y2="99.1" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="54.0" y="102.6" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">10k</text>
+<line x1="64.0" y1="74.0" x2="64.0" y2="308.0" stroke="#CBD5E1" stroke-width="1.10"/>
+<line x1="64.0" y1="308.0" x2="456.0" y2="308.0" stroke="#CBD5E1" stroke-width="1.10"/>
+<polygon points="77.4,300.3 99.0,264.5 168.0,199.5 260.0,150.9 444.0,100.0 444.0,308.0 77.4,308.0" fill="#2B4ACB" opacity="0.05"/>
+<polyline fill="none" stroke="#64748B" stroke-width="1.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,3" points="77.4,305.9 168.0,272.6"/>
+<polygon points="77.4,302.4 80.9,305.9 77.4,309.4 73.9,305.9" fill="#FFFFFF" stroke="#64748B" stroke-width="1.40"/>
+<polygon points="168.0,269.1 171.5,272.6 168.0,276.1 164.5,272.6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.40"/>
+<polyline fill="none" stroke="#475569" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,3" points="77.4,302.3 168.0,265.5"/>
+<polygon points="77.4,298.5 73.6,305.6 81.2,305.6" fill="#FFFFFF" stroke="#475569" stroke-width="1.50"/>
+<polygon points="168.0,261.7 164.2,268.8 171.8,268.8" fill="#FFFFFF" stroke="#475569" stroke-width="1.50"/>
+<polyline fill="none" stroke="#94A3B8" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3" points="77.4,302.1 168.0,244.1"/>
+<circle cx="77.4" cy="302.1" r="3.4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.50"/>
+<circle cx="168.0" cy="244.1" r="3.4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.50"/>
+<text x="174.0" y="232.1" font-size="9.2" fill="#64748B" font-weight="700" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">3,058</text>
+<text x="174.0" y="243.1" font-size="8.3" fill="#64748B" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">KV 99.95%</text>
+<polyline fill="none" stroke="#334155" stroke-width="1.80" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3,2,3" points="77.4,304.7 168.0,257.5 260.0,234.7 444.0,208.8"/>
+<rect x="74.2" y="301.5" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<rect x="164.8" y="254.3" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<rect x="256.8" y="231.5" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<rect x="440.8" y="205.6" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<text x="442.0" y="199.8" font-size="9.6" fill="#334155" font-weight="700" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">4,749</text>
+<polyline fill="none" stroke="#2B4ACB" stroke-width="2.80" stroke-linejoin="round" stroke-linecap="round" points="77.4,300.3 99.0,264.5 168.0,199.5 260.0,150.9 444.0,100.0"/>
+<circle cx="77.4" cy="300.3" r="4.6" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.30"/>
+<circle cx="99.0" cy="264.5" r="4.6" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.30"/>
+<text x="109.0" y="268.5" font-size="9.6" fill="#2B4ACB" font-weight="700" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">2,082</text>
+<circle cx="168.0" cy="199.5" r="3.8" fill="#FFFFFF" stroke="#2B4ACB" stroke-width="2.00"/>
+<text x="168.0" y="188.5" font-size="9.6" fill="#2B4ACB" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">5,192</text>
+<circle cx="260.0" cy="150.9" r="3.8" fill="#FFFFFF" stroke="#2B4ACB" stroke-width="2.00"/>
+<text x="260.0" y="139.9" font-size="9.6" fill="#2B4ACB" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">7,519</text>
+<circle cx="444.0" cy="100.0" r="4.6" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.30"/>
+<text x="442.0" y="88.0" font-size="10.8" fill="#2B4ACB" font-weight="700" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">9,955</text>
+<line x1="77.4" y1="308.0" x2="77.4" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="77.4" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">1</text>
+<line x1="168.0" y1="308.0" x2="168.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="168.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">64</text>
+<line x1="260.0" y1="308.0" x2="260.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="260.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">128</text>
+<line x1="352.0" y1="308.0" x2="352.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="352.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">192</text>
+<line x1="444.0" y1="308.0" x2="444.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="444.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">256</text>
+<line x1="99.0" y1="308.0" x2="99.0" y2="311.0" stroke="#2B4ACB" stroke-width="1.00"/>
+<text x="260.0" y="346.0" font-size="10.2" fill="#64748B" font-weight="400" text-anchor="middle">Concurrency (c)</text>
+<text x="540.0" y="60.0" font-size="13.5" fill="#0F172A" font-weight="700" text-anchor="start">Math (math_word)</text>
+<line x1="540.0" y1="308.0" x2="932.0" y2="308.0" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="530.0" y="311.5" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">0</text>
+<line x1="540.0" y1="260.6" x2="932.0" y2="260.6" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="530.0" y="264.1" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">3k</text>
+<line x1="540.0" y1="213.1" x2="932.0" y2="213.1" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="530.0" y="216.6" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">6k</text>
+<line x1="540.0" y1="165.7" x2="932.0" y2="165.7" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="530.0" y="169.2" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">9k</text>
+<line x1="540.0" y1="118.3" x2="932.0" y2="118.3" stroke="#E2E8F0" stroke-width="0.85"/>
+<text x="530.0" y="121.8" font-size="10.0" fill="#64748B" font-weight="400" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">12k</text>
+<line x1="540.0" y1="74.0" x2="540.0" y2="308.0" stroke="#CBD5E1" stroke-width="1.10"/>
+<line x1="540.0" y1="308.0" x2="932.0" y2="308.0" stroke="#CBD5E1" stroke-width="1.10"/>
+<polygon points="553.4,298.6 575.0,255.1 644.0,181.6 736.0,132.8 920.0,104.1 920.0,308.0 553.4,308.0" fill="#2B4ACB" opacity="0.05"/>
+<polyline fill="none" stroke="#64748B" stroke-width="1.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,3" points="553.4,306.4 644.0,277.8"/>
+<polygon points="553.4,302.9 556.9,306.4 553.4,309.9 549.9,306.4" fill="#FFFFFF" stroke="#64748B" stroke-width="1.40"/>
+<polygon points="644.0,274.3 647.5,277.8 644.0,281.3 640.5,277.8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.40"/>
+<polyline fill="none" stroke="#475569" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7,3" points="553.4,301.1 644.0,252.8"/>
+<polygon points="553.4,297.3 549.6,304.3 557.2,304.3" fill="#FFFFFF" stroke="#475569" stroke-width="1.50"/>
+<polygon points="644.0,249.0 640.2,256.1 647.8,256.1" fill="#FFFFFF" stroke="#475569" stroke-width="1.50"/>
+<polyline fill="none" stroke="#94A3B8" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3" points="553.4,300.5 644.0,226.6"/>
+<circle cx="553.4" cy="300.5" r="3.4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.50"/>
+<circle cx="644.0" cy="226.6" r="3.4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.50"/>
+<text x="650.0" y="214.6" font-size="9.2" fill="#64748B" font-weight="700" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">5,147</text>
+<text x="650.0" y="225.6" font-size="8.3" fill="#64748B" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">KV 99.95%</text>
+<polyline fill="none" stroke="#334155" stroke-width="1.80" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3,2,3" points="553.4,305.5 644.0,268.5 736.0,250.6 920.0,231.4"/>
+<rect x="550.2" y="302.3" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<rect x="640.8" y="265.3" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<rect x="732.8" y="247.4" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<rect x="916.8" y="228.2" width="6.4" height="6.4" fill="#FFFFFF" stroke="#334155" stroke-width="1.50"/>
+<text x="918.0" y="222.4" font-size="9.6" fill="#334155" font-weight="700" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">4,847</text>
+<polyline fill="none" stroke="#2B4ACB" stroke-width="2.80" stroke-linejoin="round" stroke-linecap="round" points="553.4,298.6 575.0,255.1 644.0,181.6 736.0,132.8 920.0,104.1"/>
+<circle cx="553.4" cy="298.6" r="4.6" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.30"/>
+<circle cx="575.0" cy="255.1" r="4.6" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.30"/>
+<text x="585.0" y="259.1" font-size="9.6" fill="#2B4ACB" font-weight="700" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">3,347</text>
+<circle cx="644.0" cy="181.6" r="3.8" fill="#FFFFFF" stroke="#2B4ACB" stroke-width="2.00"/>
+<text x="644.0" y="170.6" font-size="9.6" fill="#2B4ACB" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">7,992</text>
+<circle cx="736.0" cy="132.8" r="3.8" fill="#FFFFFF" stroke="#2B4ACB" stroke-width="2.00"/>
+<text x="736.0" y="121.8" font-size="9.6" fill="#2B4ACB" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">11,080</text>
+<circle cx="920.0" cy="104.1" r="4.6" fill="#2B4ACB" stroke="#FFFFFF" stroke-width="1.30"/>
+<text x="918.0" y="92.1" font-size="10.8" fill="#2B4ACB" font-weight="700" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">12,896</text>
+<line x1="553.4" y1="308.0" x2="553.4" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="553.4" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">1</text>
+<line x1="644.0" y1="308.0" x2="644.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="644.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">64</text>
+<line x1="736.0" y1="308.0" x2="736.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="736.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">128</text>
+<line x1="828.0" y1="308.0" x2="828.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="828.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">192</text>
+<line x1="920.0" y1="308.0" x2="920.0" y2="312.0" stroke="#CBD5E1" stroke-width="1.00"/>
+<text x="920.0" y="326.0" font-size="9.8" fill="#334155" font-weight="400" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">256</text>
+<line x1="575.0" y1="308.0" x2="575.0" y2="311.0" stroke="#2B4ACB" stroke-width="1.00"/>
+<text x="736.0" y="346.0" font-size="10.2" fill="#64748B" font-weight="400" text-anchor="middle">Concurrency (c)</text>
+<text x="18.0" y="191.0" font-size="10.5" fill="#334155" font-weight="500" text-anchor="middle" transform="rotate(-90 18.0 191.0)">Output throughput (tok/s)</text>
+</svg>
