@@ -1,0 +1,124 @@
+{
+  "kind": "candidate-plans-not-receipt",
+  "plans": {
+    "128": {
+      "config": [
+        {
+          "block_shape": [
+            8,
+            256,
+            64
+          ],
+          "warp_shape": [
+            8,
+            64,
+            64
+          ],
+          "use_stream_k": false,
+          "use_f16_accum": false,
+          "num_sms": 188,
+          "num_stages": 4,
+          "num_ctas_per_sm": 2,
+          "output_chunk_rows": 0,
+          "use_pdl": true,
+          "use_tma": true,
+          "use_warp_spec": false,
+          "use_tma_a": false,
+          "use_tma_c": false,
+          "evict_weights_first": true,
+          "mma_type": "mma",
+          "use_tma_as": false,
+          "use_tma_as2": false
+        },
+        {
+          "block_shape": [
+            8,
+            256,
+            64
+          ],
+          "warp_shape": [
+            8,
+            32,
+            64
+          ],
+          "use_stream_k": false,
+          "use_f16_accum": false,
+          "num_sms": 188,
+          "num_stages": 4,
+          "num_ctas_per_sm": 1,
+          "output_chunk_rows": 0,
+          "use_pdl": true,
+          "use_tma": true,
+          "use_warp_spec": false,
+          "use_tma_a": false,
+          "use_tma_c": false,
+          "evict_weights_first": true,
+          "mma_type": "mma",
+          "use_tma_as": false,
+          "use_tma_as2": false
+        }
+      ],
+      "base": [
+        {
+          "block_shape": [
+            8,
+            256,
+            64
+          ],
+          "warp_shape": [
+            8,
+            32,
+            64
+          ],
+          "use_stream_k": true,
+          "use_f16_accum": false,
+          "num_sms": 188,
+          "num_stages": 4,
+          "num_ctas_per_sm": 1,
+          "output_chunk_rows": 0,
+          "use_pdl": true,
+          "use_tma": true,
+          "use_warp_spec": false,
+          "use_tma_a": false,
+          "use_tma_c": false,
+          "evict_weights_first": true,
+          "mma_type": "mma",
+          "use_tma_as": false,
+          "use_tma_as2": false
+        },
+        {
+          "block_shape": [
+            8,
+            256,
+            64
+          ],
+          "warp_shape": [
+            8,
+            32,
+            64
+          ],
+          "use_stream_k": false,
+          "use_f16_accum": false,
+          "num_sms": 188,
+          "num_stages": 4,
+          "num_ctas_per_sm": 1,
+          "output_chunk_rows": 0,
+          "use_pdl": true,
+          "use_tma": true,
+          "use_warp_spec": false,
+          "use_tma_a": false,
+          "use_tma_c": false,
+          "evict_weights_first": true,
+          "mma_type": "mma",
+          "use_tma_as": false,
+          "use_tma_as2": false
+        }
+      ],
+      "layer_keys": [
+        "768220d01e0749696520a3be3c881b743eed61de255c3daae34ee415325f4208",
+        "98e3710692c18526eb4fe2ad39e2781a8b4122ed0d2e17f5ddf6b29937d55dd1"
+      ]
+    }
+  },
+  "humming_version": "0.1.20"
+}

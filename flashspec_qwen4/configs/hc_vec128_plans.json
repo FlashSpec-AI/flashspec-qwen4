@@ -1,0 +1,37 @@
+{
+  "kind": "candidate-plans-not-receipt",
+  "plans": {
+    "5:260": {
+      "config": 4,
+      "pdl": true
+    },
+    "5:272": {
+      "config": 4,
+      "pdl": true
+    },
+    "6:260": {
+      "config": 4,
+      "pdl": true
+    },
+    "6:272": {
+      "config": 4,
+      "pdl": true
+    },
+    "7:260": {
+      "config": 4,
+      "pdl": true
+    },
+    "7:272": {
+      "config": 4,
+      "pdl": true
+    },
+    "8:260": {
+      "config": 4,
+      "pdl": true
+    },
+    "8:272": {
+      "config": 1,
+      "pdl": true
+    }
+  }
+}

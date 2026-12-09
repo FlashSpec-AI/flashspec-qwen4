@@ -1,0 +1,21 @@
+{
+  "plans": {
+    "1:8": true,
+    "1:16": true,
+    "1:32": true,
+    "1:64": true,
+    "2:8": true,
+    "2:16": true,
+    "2:32": true,
+    "2:64": true,
+    "4:8": true,
+    "4:16": true,
+    "4:32": true,
+    "4:64": true,
+    "8:8": true,
+    "8:16": true,
+    "8:32": true,
+    "8:64": true
+  },
+  "kind": "candidate-plans-not-receipt"
+}

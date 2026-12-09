@@ -1,0 +1,1065 @@
+{
+  "plans": {
+    "1x12352x2048": {
+      "backend": "native"
+    },
+    "4x12352x2048": {
+      "backend": "native"
+    },
+    "7x12352x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x12352x2048": {
+      "backend": "triton",
+      "config": [
+        16,
+        64,
+        64,
+        4
+      ]
+    },
+    "16x12352x2048": {
+      "backend": "native"
+    },
+    "32x12352x2048": {
+      "backend": "triton",
+      "config": [
+        16,
+        64,
+        64,
+        4
+      ]
+    },
+    "64x12352x2048": {
+      "backend": "native"
+    },
+    "128x12352x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "192x12352x2048": {
+      "backend": "native"
+    },
+    "256x12352x2048": {
+      "backend": "native"
+    },
+    "320x12352x2048": {
+      "backend": "native"
+    },
+    "384x12352x2048": {
+      "backend": "native"
+    },
+    "448x12352x2048": {
+      "backend": "lt",
+      "algo": 0
+    },
+    "512x12352x2048": {
+      "backend": "native"
+    },
+    "640x12352x2048": {
+      "backend": "native"
+    },
+    "768x12352x2048": {
+      "backend": "native"
+    },
+    "896x12352x2048": {
+      "backend": "native"
+    },
+    "1024x12352x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "1152x12352x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "1280x12352x2048": {
+      "backend": "native"
+    },
+    "1x2048x4096": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 1,
+        "block_size": 128,
+        "outputs_per_block": 1,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "4x2048x4096": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x2048x4096": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x2048x4096": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x2048x4096": {
+      "backend": "native"
+    },
+    "32x2048x4096": {
+      "backend": "native"
+    },
+    "64x2048x4096": {
+      "backend": "native"
+    },
+    "128x2048x4096": {
+      "backend": "native"
+    },
+    "192x2048x4096": {
+      "backend": "native"
+    },
+    "256x2048x4096": {
+      "backend": "native"
+    },
+    "320x2048x4096": {
+      "backend": "native"
+    },
+    "384x2048x4096": {
+      "backend": "native"
+    },
+    "448x2048x4096": {
+      "backend": "native"
+    },
+    "512x2048x4096": {
+      "backend": "lt",
+      "algo": 0
+    },
+    "640x2048x4096": {
+      "backend": "native"
+    },
+    "768x2048x4096": {
+      "backend": "native"
+    },
+    "896x2048x4096": {
+      "backend": "native"
+    },
+    "1024x2048x4096": {
+      "backend": "lt",
+      "algo": 0
+    },
+    "1152x2048x4096": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "1280x2048x4096": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "1x9216x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 1,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "4x9216x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x9216x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x9216x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x9216x2048": {
+      "backend": "native"
+    },
+    "32x9216x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "64x9216x2048": {
+      "backend": "triton",
+      "config": [
+        16,
+        64,
+        64,
+        4
+      ]
+    },
+    "128x9216x2048": {
+      "backend": "native"
+    },
+    "192x9216x2048": {
+      "backend": "lt",
+      "algo": 3
+    },
+    "256x9216x2048": {
+      "backend": "native"
+    },
+    "320x9216x2048": {
+      "backend": "native"
+    },
+    "384x9216x2048": {
+      "backend": "native"
+    },
+    "448x9216x2048": {
+      "backend": "native"
+    },
+    "512x9216x2048": {
+      "backend": "native"
+    },
+    "640x9216x2048": {
+      "backend": "native"
+    },
+    "768x9216x2048": {
+      "backend": "native"
+    },
+    "896x9216x2048": {
+      "backend": "native"
+    },
+    "1024x9216x2048": {
+      "backend": "native"
+    },
+    "1152x9216x2048": {
+      "backend": "native"
+    },
+    "1280x9216x2048": {
+      "backend": "native"
+    },
+    "1x256x2048": {
+      "backend": "splitk",
+      "splits": 8
+    },
+    "4x256x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x256x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x256x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x256x2048": {
+      "backend": "native"
+    },
+    "32x256x2048": {
+      "backend": "native"
+    },
+    "64x256x2048": {
+      "backend": "native"
+    },
+    "128x256x2048": {
+      "backend": "native"
+    },
+    "192x256x2048": {
+      "backend": "native"
+    },
+    "256x256x2048": {
+      "backend": "native"
+    },
+    "320x256x2048": {
+      "backend": "native"
+    },
+    "384x256x2048": {
+      "backend": "native"
+    },
+    "448x256x2048": {
+      "backend": "native"
+    },
+    "512x256x2048": {
+      "backend": "native"
+    },
+    "640x256x2048": {
+      "backend": "native"
+    },
+    "768x256x2048": {
+      "backend": "native"
+    },
+    "896x256x2048": {
+      "backend": "native"
+    },
+    "1024x256x2048": {
+      "backend": "native"
+    },
+    "1152x256x2048": {
+      "backend": "native"
+    },
+    "1280x256x2048": {
+      "backend": "native"
+    },
+    "1x1024x2048": {
+      "backend": "splitk",
+      "splits": 2
+    },
+    "4x1024x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x1024x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x1024x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x1024x2048": {
+      "backend": "native"
+    },
+    "32x1024x2048": {
+      "backend": "native"
+    },
+    "64x1024x2048": {
+      "backend": "native"
+    },
+    "128x1024x2048": {
+      "backend": "native"
+    },
+    "192x1024x2048": {
+      "backend": "native"
+    },
+    "256x1024x2048": {
+      "backend": "native"
+    },
+    "320x1024x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "384x1024x2048": {
+      "backend": "native"
+    },
+    "448x1024x2048": {
+      "backend": "native"
+    },
+    "512x1024x2048": {
+      "backend": "native"
+    },
+    "640x1024x2048": {
+      "backend": "native"
+    },
+    "768x1024x2048": {
+      "backend": "native"
+    },
+    "896x1024x2048": {
+      "backend": "native"
+    },
+    "1024x1024x2048": {
+      "backend": "native"
+    },
+    "1152x1024x2048": {
+      "backend": "native"
+    },
+    "1280x1024x2048": {
+      "backend": "native"
+    },
+    "1x248320x2048": {
+      "backend": "native"
+    },
+    "4x248320x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x248320x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x248320x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x248320x2048": {
+      "backend": "native"
+    },
+    "32x248320x2048": {
+      "backend": "native"
+    },
+    "64x248320x2048": {
+      "backend": "native"
+    },
+    "128x248320x2048": {
+      "backend": "native"
+    },
+    "192x248320x2048": {
+      "backend": "native"
+    },
+    "256x248320x2048": {
+      "backend": "native"
+    },
+    "320x248320x2048": {
+      "backend": "lt",
+      "algo": 3
+    },
+    "384x248320x2048": {
+      "backend": "native"
+    },
+    "448x248320x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "512x248320x2048": {
+      "backend": "native"
+    },
+    "640x248320x2048": {
+      "backend": "native"
+    },
+    "768x248320x2048": {
+      "backend": "lt",
+      "algo": 0
+    },
+    "896x248320x2048": {
+      "backend": "native"
+    },
+    "1024x248320x2048": {
+      "backend": "native"
+    },
+    "1152x248320x2048": {
+      "backend": "lt",
+      "algo": 0
+    },
+    "1280x248320x2048": {
+      "backend": "native"
+    },
+    "1x12288x2048": {
+      "backend": "native"
+    },
+    "4x12288x2048": {
+      "backend": "native"
+    },
+    "7x12288x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x12288x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x12288x2048": {
+      "backend": "native"
+    },
+    "32x12288x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "64x12288x2048": {
+      "backend": "native"
+    },
+    "128x12288x2048": {
+      "backend": "native"
+    },
+    "192x12288x2048": {
+      "backend": "native"
+    },
+    "256x12288x2048": {
+      "backend": "native"
+    },
+    "320x12288x2048": {
+      "backend": "native"
+    },
+    "384x12288x2048": {
+      "backend": "native"
+    },
+    "448x12288x2048": {
+      "backend": "lt",
+      "algo": 0
+    },
+    "512x12288x2048": {
+      "backend": "native"
+    },
+    "640x12288x2048": {
+      "backend": "native"
+    },
+    "768x12288x2048": {
+      "backend": "native"
+    },
+    "896x12288x2048": {
+      "backend": "native"
+    },
+    "1024x12288x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "1152x12288x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "1280x12288x2048": {
+      "backend": "native"
+    },
+    "1x64x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 1,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "4x64x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x64x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x64x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x64x2048": {
+      "backend": "native"
+    },
+    "32x64x2048": {
+      "backend": "native"
+    },
+    "64x64x2048": {
+      "backend": "native"
+    },
+    "128x64x2048": {
+      "backend": "native"
+    },
+    "192x64x2048": {
+      "backend": "native"
+    },
+    "256x64x2048": {
+      "backend": "native"
+    },
+    "320x64x2048": {
+      "backend": "native"
+    },
+    "384x64x2048": {
+      "backend": "native"
+    },
+    "448x64x2048": {
+      "backend": "native"
+    },
+    "512x64x2048": {
+      "backend": "native"
+    },
+    "640x64x2048": {
+      "backend": "native"
+    },
+    "768x64x2048": {
+      "backend": "native"
+    },
+    "896x64x2048": {
+      "backend": "native"
+    },
+    "1024x64x2048": {
+      "backend": "native"
+    },
+    "1152x64x2048": {
+      "backend": "native"
+    },
+    "1280x64x2048": {
+      "backend": "native"
+    },
+    "1x2048x512": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 1,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "4x2048x512": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "7x2048x512": {
+      "backend": "triton",
+      "config": [
+        16,
+        64,
+        64,
+        4
+      ]
+    },
+    "8x2048x512": {
+      "backend": "triton",
+      "config": [
+        16,
+        64,
+        64,
+        4
+      ]
+    },
+    "16x2048x512": {
+      "backend": "native"
+    },
+    "32x2048x512": {
+      "backend": "triton",
+      "config": [
+        32,
+        64,
+        64,
+        4
+      ]
+    },
+    "64x2048x512": {
+      "backend": "native"
+    },
+    "128x2048x512": {
+      "backend": "lt",
+      "algo": 3
+    },
+    "192x2048x512": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "256x2048x512": {
+      "backend": "native"
+    },
+    "320x2048x512": {
+      "backend": "native"
+    },
+    "384x2048x512": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "448x2048x512": {
+      "backend": "native"
+    },
+    "512x2048x512": {
+      "backend": "native"
+    },
+    "640x2048x512": {
+      "backend": "native"
+    },
+    "768x2048x512": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "896x2048x512": {
+      "backend": "native"
+    },
+    "1024x2048x512": {
+      "backend": "native"
+    },
+    "1152x2048x512": {
+      "backend": "native"
+    },
+    "1280x2048x512": {
+      "backend": "native"
+    },
+    "1x9856x2048": {
+      "backend": "native"
+    },
+    "4x9856x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "7x9856x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 4,
+        "static_k": 2048
+      }
+    },
+    "8x9856x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "16x9856x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "32x9856x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "64x9856x2048": {
+      "backend": "native"
+    },
+    "128x9856x2048": {
+      "backend": "native"
+    },
+    "192x9856x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "256x9856x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "320x9856x2048": {
+      "backend": "native"
+    },
+    "384x9856x2048": {
+      "backend": "native"
+    },
+    "448x9856x2048": {
+      "backend": "native"
+    },
+    "512x9856x2048": {
+      "backend": "native"
+    },
+    "640x9856x2048": {
+      "backend": "native"
+    },
+    "768x9856x2048": {
+      "backend": "native"
+    },
+    "896x9856x2048": {
+      "backend": "native"
+    },
+    "1024x9856x2048": {
+      "backend": "native"
+    },
+    "1152x9856x2048": {
+      "backend": "native"
+    },
+    "1280x9856x2048": {
+      "backend": "native"
+    },
+    "1x10240x2048": {
+      "backend": "native"
+    },
+    "4x10240x2048": {
+      "backend": "native"
+    },
+    "7x10240x2048": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 64,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "8x10240x2048": {
+      "backend": "triton",
+      "config": [
+        16,
+        64,
+        64,
+        4
+      ]
+    },
+    "16x10240x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "32x10240x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "64x10240x2048": {
+      "backend": "native"
+    },
+    "128x10240x2048": {
+      "backend": "native"
+    },
+    "192x10240x2048": {
+      "backend": "lt",
+      "algo": 3
+    },
+    "256x10240x2048": {
+      "backend": "native"
+    },
+    "320x10240x2048": {
+      "backend": "native"
+    },
+    "384x10240x2048": {
+      "backend": "native"
+    },
+    "448x10240x2048": {
+      "backend": "native"
+    },
+    "512x10240x2048": {
+      "backend": "native"
+    },
+    "640x10240x2048": {
+      "backend": "native"
+    },
+    "768x10240x2048": {
+      "backend": "native"
+    },
+    "896x10240x2048": {
+      "backend": "native"
+    },
+    "1024x10240x2048": {
+      "backend": "native"
+    },
+    "1152x10240x2048": {
+      "backend": "native"
+    },
+    "1280x10240x2048": {
+      "backend": "lt",
+      "algo": 2
+    },
+    "1x256x8192": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 1,
+        "block_size": 128,
+        "outputs_per_block": 1,
+        "k_unroll": 2,
+        "vector_width": 8,
+        "static_k": null
+      }
+    },
+    "4x256x8192": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 4,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 4,
+        "static_k": 8192
+      }
+    },
+    "7x256x8192": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 7,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 4,
+        "static_k": 8192
+      }
+    },
+    "8x256x8192": {
+      "backend": "cute",
+      "config": {
+        "num_rows": 8,
+        "block_size": 128,
+        "outputs_per_block": 2,
+        "k_unroll": 2,
+        "vector_width": 4,
+        "static_k": 8192
+      }
+    },
+    "16x256x8192": {
+      "backend": "native"
+    },
+    "32x256x8192": {
+      "backend": "native"
+    },
+    "64x256x8192": {
+      "backend": "native"
+    },
+    "128x256x8192": {
+      "backend": "native"
+    },
+    "192x256x8192": {
+      "backend": "native"
+    },
+    "256x256x8192": {
+      "backend": "native"
+    },
+    "320x256x8192": {
+      "backend": "native"
+    },
+    "384x256x8192": {
+      "backend": "native"
+    },
+    "448x256x8192": {
+      "backend": "native"
+    },
+    "512x256x8192": {
+      "backend": "native"
+    },
+    "640x256x8192": {
+      "backend": "native"
+    },
+    "768x256x8192": {
+      "backend": "native"
+    },
+    "896x256x8192": {
+      "backend": "native"
+    },
+    "1024x256x8192": {
+      "backend": "native"
+    },
+    "1152x256x8192": {
+      "backend": "native"
+    },
+    "1280x256x8192": {
+      "backend": "native"
+    }
+  },
+  "kind": "candidate-plans-not-receipt"
+}

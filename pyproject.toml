@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashspec-qwen4"
+version = "0.1.0"
+description = "Single-GPU Qwen4 speculative serving on SM120"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = ["numpy>=2", "huggingface-hub>=0.36"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9", "build", "torch>=2.9"]
+
+[project.scripts]
+flashspec = "flashspec_qwen4.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["flashspec_qwen4*"]
+
+[tool.setuptools.package-data]
+flashspec_qwen4 = ["csrc/*.cu", "csrc/*.cpp", "overlay/*.py", "configs/*.json", "configs/triton_moe/*.json"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]

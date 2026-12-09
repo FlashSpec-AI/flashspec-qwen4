@@ -1,0 +1,256 @@
+{
+  "plans": {
+    "280x12352x2048": {
+      "backend": "native"
+    },
+    "320x12352x2048": {
+      "backend": "native"
+    },
+    "512x12352x2048": {
+      "backend": "streamk",
+      "config": [
+        256,
+        128,
+        64,
+        3,
+        8
+      ]
+    },
+    "640x12352x2048": {
+      "backend": "native"
+    },
+    "768x12352x2048": {
+      "backend": "native"
+    },
+    "976x12352x2048": {
+      "backend": "streamk",
+      "config": [
+        256,
+        128,
+        64,
+        3,
+        8
+      ]
+    },
+    "1024x12352x2048": {
+      "backend": "streamk",
+      "config": [
+        256,
+        128,
+        64,
+        3,
+        8
+      ]
+    },
+    "1280x12352x2048": {
+      "backend": "native"
+    },
+    "280x2048x4096": {
+      "backend": "lt",
+      "choice": [
+        0,
+        21,
+        15,
+        18,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "320x2048x4096": {
+      "backend": "lt",
+      "choice": [
+        0,
+        21,
+        15,
+        18,
+        1,
+        0,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "512x2048x4096": {
+      "backend": "native"
+    },
+    "640x2048x4096": {
+      "backend": "native"
+    },
+    "768x2048x4096": {
+      "backend": "streamk",
+      "config": [
+        128,
+        128,
+        64,
+        3,
+        4
+      ]
+    },
+    "976x2048x4096": {
+      "backend": "native"
+    },
+    "1024x2048x4096": {
+      "backend": "native"
+    },
+    "1280x2048x4096": {
+      "backend": "native",
+      "ms_cold": 0.07983999699354172,
+      "ms_warm": 0.06652799993753433
+    },
+    "280x9856x2048": {
+      "backend": "lt",
+      "choice": [
+        1,
+        21,
+        18,
+        12,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "320x9856x2048": {
+      "backend": "native"
+    },
+    "512x9856x2048": {
+      "backend": "native"
+    },
+    "640x9856x2048": {
+      "backend": "streamk",
+      "config": [
+        128,
+        256,
+        64,
+        3,
+        8
+      ]
+    },
+    "768x9856x2048": {
+      "backend": "native"
+    },
+    "976x9856x2048": {
+      "backend": "native"
+    },
+    "1024x9856x2048": {
+      "backend": "native"
+    },
+    "1280x9856x2048": {
+      "backend": "streamk",
+      "config": [
+        256,
+        128,
+        64,
+        3,
+        8
+      ]
+    },
+    "896x12352x2048": {
+      "backend": "native"
+    },
+    "896x2048x4096": {
+      "backend": "native"
+    },
+    "896x9856x2048": {
+      "backend": "native"
+    },
+    "384x12352x2048": {
+      "backend": "native"
+    },
+    "384x2048x4096": {
+      "backend": "native"
+    },
+    "384x9856x2048": {
+      "backend": "native"
+    },
+    "448x12352x2048": {
+      "backend": "lt",
+      "choice": [
+        0,
+        21,
+        21,
+        10,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "448x2048x4096": {
+      "backend": "native"
+    },
+    "448x9856x2048": {
+      "backend": "native"
+    },
+    "576x12352x2048": {
+      "backend": "native"
+    },
+    "576x2048x4096": {
+      "backend": "lt",
+      "choice": [
+        1,
+        21,
+        18,
+        12,
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    "576x9856x2048": {
+      "backend": "native"
+    },
+    "704x12352x2048": {
+      "backend": "lt",
+      "choice": [
+        3,
+        21,
+        21,
+        10,
+        1,
+        0,
+        0,
+        6,
+        0,
+        0
+      ]
+    },
+    "704x2048x4096": {
+      "backend": "native"
+    },
+    "704x9856x2048": {
+      "backend": "native"
+    },
+    "832x12352x2048": {
+      "backend": "native"
+    },
+    "832x2048x4096": {
+      "backend": "native"
+    },
+    "832x9856x2048": {
+      "backend": "native"
+    },
+    "1152x12352x2048": {
+      "backend": "native"
+    },
+    "1152x2048x4096": {
+      "backend": "native"
+    },
+    "1152x9856x2048": {
+      "backend": "native"
+    }
+  },
+  "kind": "candidate-plans-not-receipt"
+}

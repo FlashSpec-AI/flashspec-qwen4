@@ -1,0 +1,10 @@
+FlashSpec Qwen4
+
+This package includes modified code and embedded runtime overlays from vLLM.
+Copyright contributors to the vLLM project. Apache License 2.0.
+The embedded RecoverSSM implementation retains the upstream attribution
+notices and arithmetic from vLLM changes 59366 (1867da122d6e) and 67590
+(ca0dfb72e158); compatibility is pinned to bf151b7eb1403d3671200e0cd19ad9821fe4320f.
+
+Files have been reorganized, runtime imports and caches made package-local,
+and experiment launch/report utilities removed for standalone distribution.

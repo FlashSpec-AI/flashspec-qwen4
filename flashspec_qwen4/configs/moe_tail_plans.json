@@ -1,0 +1,37 @@
+{
+  "kind": "candidate-plans-not-receipt",
+  "plans": {
+    "1": [
+      32,
+      true
+    ],
+    "2": [
+      32,
+      true
+    ],
+    "3": [
+      32,
+      true
+    ],
+    "4": [
+      32,
+      true
+    ],
+    "5": [
+      32,
+      true
+    ],
+    "6": [
+      32,
+      true
+    ],
+    "7": [
+      32,
+      true
+    ],
+    "8": [
+      32,
+      true
+    ]
+  }
+}

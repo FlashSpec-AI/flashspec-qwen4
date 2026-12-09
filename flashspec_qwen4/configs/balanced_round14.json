@@ -1,0 +1,146 @@
+{
+  "kind": "candidate-plans-not-receipt",
+  "bf16_plans": {
+    "64x248320x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "64x2048x512": {
+      "backend": "lt",
+      "algo": 3
+    },
+    "72x12352x2048": {
+      "backend": "triton",
+      "config": [
+        64,
+        64,
+        64,
+        4
+      ]
+    },
+    "72x248320x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "80x12352x2048": {
+      "backend": "triton",
+      "config": [
+        64,
+        64,
+        64,
+        4
+      ]
+    },
+    "80x248320x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "88x12352x2048": {
+      "backend": "triton",
+      "config": [
+        64,
+        128,
+        64,
+        4
+      ]
+    },
+    "88x248320x2048": {
+      "backend": "lt",
+      "algo": 1
+    },
+    "96x12352x2048": {
+      "backend": "triton",
+      "config": [
+        64,
+        64,
+        64,
+        4
+      ]
+    },
+    "104x12352x2048": {
+      "backend": "triton",
+      "config": [
+        64,
+        64,
+        64,
+        4
+      ]
+    }
+  },
+  "hc_up_plans": {
+    "72x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    },
+    "80x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    },
+    "88x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    },
+    "96x8192x256": {
+      "backend": "triton",
+      "config": [
+        64,
+        64,
+        64,
+        4
+      ]
+    },
+    "104x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    },
+    "112x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    },
+    "120x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    },
+    "128x8192x256": {
+      "backend": "triton",
+      "config": [
+        128,
+        64,
+        64,
+        4
+      ]
+    }
+  },
+  "gdn_split_v": 1,
+  "max_num_seqs": 24
+}
